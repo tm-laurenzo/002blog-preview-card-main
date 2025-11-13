@@ -1,0 +1,187 @@
+/* ========================================
+   CSS Variables
+   ======================================== */
+:root {
+  --color-yellow: hsl(47, 88%, 63%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-gray-500: hsl(0, 0%, 42%);
+  --color-gray-950: hsl(0, 0%, 7%);
+  
+  --font-family: 'Figtree', sans-serif;
+  --font-weight-medium: 500;
+  --font-weight-bold: 800;
+}
+
+/* ========================================
+   Reset & Base Styles
+   ======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-gray-950);
+  background-color: var(--color-yellow);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+/* ========================================
+   Main Container
+   ======================================== */
+.container {
+  width: 100%;
+  max-width: 384px;
+  background-color: var(--color-white);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.2);
+  border: 2px solid var(--color-gray-950);
+}
+
+/* ========================================
+   Article Image
+   ======================================== */
+.article-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ========================================
+   Card Content
+   ======================================== */
+.card-content {
+  padding: 24px;
+}
+
+/* Category Badge */
+.category {
+  display: inline-block;
+  background-color: var(--color-yellow);
+  color: var(--color-gray-950);
+  font-weight: var(--font-weight-bold);
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  text-transform: capitalize;
+}
+
+/* Published Date */
+.published-date {
+  display: block;
+  font-size: 14px;
+  color: var(--color-gray-500);
+  margin-bottom: 12px;
+  font-weight: var(--font-weight-medium);
+}
+
+/* Article Title */
+.article-title {
+  font-size: 24px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-gray-950);
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.article-title:hover {
+  color: var(--color-yellow);
+}
+
+/* Article Description */
+.article-description {
+  font-size: 16px;
+  color: var(--color-gray-500);
+  margin-bottom: 24px;
+  line-height: 1.6;
+  font-weight: var(--font-weight-medium);
+}
+
+/* ========================================
+   Author Section
+   ======================================== */
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.author-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-name {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-gray-950);
+  font-size: 14px;
+}
+
+/* ========================================
+   Attribution
+   ======================================== */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 40px;
+  color: var(--color-white);
+}
+
+.attribution a {
+  color: var(--color-white);
+  font-weight: var(--font-weight-bold);
+  text-decoration: none;
+}
+
+.attribution a:hover {
+  text-decoration: underline;
+}
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+@media (min-width: 768px) {
+  .container {
+    max-width: 384px;
+  }
+  
+  .article-title {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 374px) {
+  body {
+    padding: 16px;
+  }
+  
+  .card-content {
+    padding: 20px;
+  }
+  
+  .article-title {
+    font-size: 22px;
+  }
+  
+  .article-description {
+    font-size: 15px;
+  }
+}
